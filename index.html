@@ -1,0 +1,449 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Androidsoft</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+  <link rel="stylesheet" href="style.css">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+
+</head>
+
+<body>
+
+  <!-- ======================== -->
+  <!-- BARRA DE NAVEGACION -->
+  <!-- ======================== -->
+
+  <header>
+    <div class="container">
+      <nav class="navbar navbar-expand-lg navbar-dark">
+        <div class="container-fluid">
+          <a class="navbar-brand" href="#">
+            <img src="logo.png" alt="" height="60" width="230px">
+          </a>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+            data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
+            aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="navbarSupportedContent">
+            <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+              <li class="nav-item">
+                <a class="nav-link active" aria-current="page" href="#">Servicios</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link active" href="#">Productos</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link active" aria-current="page" href="#">Contacto</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ======================== -->
+  <!-- CARROUSEL DE IMAGENES -->
+  <!-- ======================== -->
+
+  <div id="carouselExampleIndicators" class="carousel slide">
+    <div class="carousel-indicators">
+      <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0" class="active"
+        aria-current="true" aria-label="Slide 1"></button>
+      <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1"
+        aria-label="Slide 2"></button>
+      <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="2"
+        aria-label="Slide 3"></button>
+    </div>
+    <div class="carousel-inner">
+      <div class="carousel-item active">
+        <img src="img/slide1.png" class="d-block w-100" alt="">
+      </div>
+      <div class="carousel-item">
+        <img src="img/slide2.png" class="d-block w-100" alt="...">
+      </div>
+      <div class="carousel-item">
+        <img src="img/slide3.png" class="d-block w-100" alt="...">
+      </div>
+    </div>
+    <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleIndicators"
+      data-bs-slide="prev">
+      <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Previous</span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleIndicators"
+      data-bs-slide="next">
+      <span class="carousel-control-next-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Next</span>
+    </button>
+  </div>
+
+
+  <!-- ======================== -->
+  <!-- NUESTROS SERVICIOS -->
+  <!-- ======================== -->
+
+  <!-- Sección Minimalista Oscura -->
+  <section id="servicios" class="py-5" style="background:#0d0d0d; color:#f2f2f2;">
+    <div class="container text-center">
+
+      <div class="row g-5 justify-content-center">
+
+        <!-- Reparación de Celulares -->
+        <div class="col-md-4">
+          <div class="mb-3">
+            <i class="bi bi-phone-fill" style="font-size:4rem; color:#4dabf7;"></i>
+          </div>
+          <h4 class="fw-semibold mb-3">Reparación de Celulares</h4>
+          <p class="mb-4">Cambio de pantalla, batería, carga y fallas de placa.</p>
+          <a href="#" class="btn btn-outline-light px-4 py-2">Consultar</a>
+        </div>
+
+        <!-- Soporte Técnico -->
+        <div class="col-md-4">
+          <div class="mb-3">
+            <i class="bi bi-cpu-fill" style="font-size:4rem; color:#74c69d;"></i>
+          </div>
+          <h4 class="fw-semibold mb-3">Soporte Técnico</h4>
+          <p class="mb-4">Optimización, limpieza de software y recuperación de datos.</p>
+          <a href="#" class="btn btn-outline-light px-4 py-2">Enviar consulta</a>
+        </div>
+
+        <!-- Venta de Accesorios -->
+        <div class="col-md-4">
+          <div class="mb-3">
+            <i class="bi bi-bag-fill" style="font-size:4rem; color:#f7d06b;"></i>
+          </div>
+          <h4 class="fw-semibold mb-3">Venta de Accesorios</h4>
+          <p class="mb-4">Fundas, cargadores, auriculares y más.</p>
+          <a href="#" class="btn btn-outline-light px-4 py-2">Ver catálogo</a>
+        </div>
+
+      </div>
+
+      <!-- CTA General -->
+      <div class="mt-5 text-center">
+        <p class="fw-semibold mb-3">¿No sabés qué servicio necesitás?</p>
+        <a href="#" class="btn btn-light btn-lg px-5 py-3">Diagnóstico Gratuito</a>
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- ======================== -->
+  <!-- GALERIA -->
+  <!-- ======================== -->
+
+  <!-- Sección: Trabajos Realizados (Carrusel estilo Instagram) -->
+  <section id="trabajos" class="py-5 bg-dark text-light" style="background:#0d0d0d;">
+    <div class="container text-center">
+
+      <h2 class="fw-bold mb-4">Trabajos Realizados</h2>
+      <p class="text-secondary mb-5">Antes y después de reparaciones reales</p>
+
+      <!-- Carrusel Instagram -->
+      <div id="carouselTrabajos" style="max-width:700px; margin:auto;" class="carousel slide" data-bs-ride="carousel">
+
+        <div class="carousel-inner rounded shadow-lg">
+
+          <!-- Item 1 -->
+          <div class="carousel-item active">
+            <img src="img/trabajo1.jpeg" class="d-block w-100 rounded" alt="Cambio de Pantalla">
+            <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-75 rounded p-2">
+              <h5 class="fw-semibold">Cambio de Pantalla – Samsung A12</h5>
+              <p class="small text-secondary">Pantalla rota, reemplazo completo.</p>
+            </div>
+          </div>
+
+          <!-- Item 2 -->
+          <div class="carousel-item">
+            <img src="img/trabajo2.jpeg" class="d-block w-100 rounded" alt="Batería cambiada">
+            <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-75 rounded p-2">
+              <h5 class="fw-semibold">Reemplazo de Batería – Redmi Note 9</h5>
+              <p class="small text-secondary">Batería inflada, cambio seguro.</p>
+            </div>
+          </div>
+
+          <!-- Item 3 -->
+          <div class="carousel-item">
+            <img src="img/trabajo3.jpeg" class="d-block w-100 rounded" alt="Reparación de placa">
+            <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-75 rounded p-2">
+              <h5 class="fw-semibold">Reparación de Placa – Moto G7</h5>
+              <p class="small text-secondary">Corto en placa, diagnóstico y recuperación.</p>
+            </div>
+          </div>
+
+          <!-- Item 4 -->
+          <div class="carousel-item">
+            <img src="img/trabajo4.jpeg" class="d-block w-100 rounded" alt="Reparación de placa">
+            <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-75 rounded p-2">
+              <h5 class="fw-semibold">Reparación de Placa – Moto G7</h5>
+              <p class="small text-secondary">Corto en placa, diagnóstico y recuperación.</p>
+            </div>
+          </div>
+
+          <!-- Item 5 -->
+          <div class="carousel-item">
+            <img src="img/trabajo5.jpeg" class="d-block w-100 rounded" alt="Reparación de placa">
+            <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-75 rounded p-2">
+              <h5 class="fw-semibold">Reparación de Placa – Moto G7</h5>
+              <p class="small text-secondary">Corto en placa, diagnóstico y recuperación.</p>
+            </div>
+          </div>
+
+          <!-- Item 6 -->
+          <div class="carousel-item">
+            <img src="img/trabajo7.jpeg" class="d-block w-100 rounded" alt="Reparación de placa">
+            <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-75 rounded p-2">
+              <h5 class="fw-semibold">Reparación de Placa – Moto G7</h5>
+              <p class="small text-secondary">Corto en placa, diagnóstico y recuperación.</p>
+            </div>
+          </div>
+
+          <!-- Item 7 -->
+          <div class="carousel-item">
+            <img src="img/trabajo6.jpeg" class="d-block w-100 rounded" alt="Reparación de placa">
+            <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-75 rounded p-2">
+              <h5 class="fw-semibold">Reparación de Placa – Moto G7</h5>
+              <p class="small text-secondary">Corto en placa, diagnóstico y recuperación.</p>
+            </div>
+          </div>
+
+          <!-- Item 8 -->
+          <div class="carousel-item">
+            <img src="img/trabajo8.jpeg" class="d-block w-100 rounded" alt="Reparación de placa">
+            <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-75 rounded p-2">
+              <h5 class="fw-semibold">Reparación de Placa – Moto G7</h5>
+              <p class="small text-secondary">Corto en placa, diagnóstico y recuperación.</p>
+            </div>
+          </div>
+
+          <!-- Item 9 -->
+          <div class="carousel-item">
+            <img src="img/trabajo9.jpeg" class="d-block w-100 rounded" alt="Reparación de placa">
+            <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-75 rounded p-2">
+              <h5 class="fw-semibold">Reparación de Placa – Moto G7</h5>
+              <p class="small text-secondary">Corto en placa, diagnóstico y recuperación.</p>
+            </div>
+          </div>
+
+          <!-- Item 10 -->
+          <div class="carousel-item">
+            <img src="img/trabajo10.jpeg" class="d-block w-100 rounded" alt="Reparación de placa">
+            <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-75 rounded p-2">
+              <h5 class="fw-semibold">Reparación de Placa – Moto G7</h5>
+              <p class="small text-secondary">Corto en placa, diagnóstico y recuperación.</p>
+            </div>
+          </div>
+
+          <!-- Item 11 -->
+          <div class="carousel-item">
+            <img src="img/trabajo11.jpeg" class="d-block w-100 rounded" alt="Reparación de placa">
+            <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-75 rounded p-2">
+              <h5 class="fw-semibold">Reparación de Placa – Moto G7</h5>
+              <p class="small text-secondary">Corto en placa, diagnóstico y recuperación.</p>
+            </div>
+          </div>
+
+          <!-- Item 12 -->
+          <div class="carousel-item">
+            <img src="img/trabajo12.jpeg" class="d-block w-100 rounded" alt="Reparación de placa">
+            <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-75 rounded p-2">
+              <h5 class="fw-semibold">Reparación de Placa – Moto G7</h5>
+              <p class="small text-secondary">Corto en placa, diagnóstico y recuperación.</p>
+            </div>
+          </div>
+
+          <!-- Item 13 -->
+          <div class="carousel-item">
+            <img src="img/trabajo13.jpeg" class="d-block w-100 rounded" alt="Reparación de placa">
+            <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-75 rounded p-2">
+              <h5 class="fw-semibold">Reparación de Placa – Moto G7</h5>
+              <p class="small text-secondary">Corto en placa, diagnóstico y recuperación.</p>
+            </div>
+          </div>
+
+          <!-- Item 14 -->
+          <div class="carousel-item">
+            <img src="img/trabajo14.jpeg" class="d-block w-100 rounded" alt="Reparación de placa">
+            <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-75 rounded p-2">
+              <h5 class="fw-semibold">Reparación de Placa – Moto G7</h5>
+              <p class="small text-secondary">Corto en placa, diagnóstico y recuperación.</p>
+            </div>
+          </div>
+
+          <!-- Item 15 -->
+          <div class="carousel-item">
+            <img src="img/trabajo15.jpeg" class="d-block w-100 rounded" alt="Reparación de placa">
+            <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-75 rounded p-2">
+              <h5 class="fw-semibold">Reparación de Placa – Moto G7</h5>
+              <p class="small text-secondary">Corto en placa, diagnóstico y recuperación.</p>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Controles -->
+        <button class="carousel-control-prev" type="button" data-bs-target="#carouselTrabajos" data-bs-slide="prev">
+          <span class="carousel-control-prev-icon"></span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#carouselTrabajos" data-bs-slide="next">
+          <span class="carousel-control-next-icon"></span>
+        </button>
+
+      </div>
+    </div>
+
+  </section>
+
+  <!-- ======================== -->
+  <!-- ACCESORIOS VENTA -->
+  <!-- ======================== -->
+
+  <!-- Sección: Catálogo de Accesorios -->
+  <section id="accesorios" class="py-5" style="background:#0d0d0d; color:#f2f2f2;">
+    <div class="container">
+
+      <h2 class="fw-bold text-center mb-4">Accesorios Disponibles</h2>
+      <p class="text-secondary text-center mb-5">Fundas, cargadores, cables, auriculares y mucho más</p>
+
+      <div class="row g-4">
+
+        <!-- Producto 1 -->
+        <div class="col-md-4">
+          <div class="p-3 rounded bg-secondary bg-opacity-10 shadow-sm text-center">
+            <img src="img/cargadorespro21.png" class="img-fluid rounded mb-3" alt="Funda">
+            <h5 class="fw-semibold">Cargadores Pro21</h5>
+            <p class="text-secondary small">Para Samsung A12 / A13 / A20s - Colores disponibles</p>
+            <p class="fw-bold fs-5">$4.500</p>
+            <a href="#" class="btn btn-success w-100">Consultar por WhatsApp</a>
+          </div>
+        </div>
+
+        <!-- Producto 2 -->
+        <div class="col-md-4">
+          <div class="p-3 rounded bg-secondary bg-opacity-10 shadow-sm text-center">
+            <img src="img/auricularesm10.png" class="img-fluid rounded mb-3" alt="Cargador">
+            <h5 class="fw-semibold">Auriculares M10</h5>
+            <p class="text-secondary small">Compatible con Samsung, Motorola y Xiaomi</p>
+            <p class="fw-bold fs-5">$6.000</p>
+            <a href="#" class="btn btn-success w-100">Consultar por WhatsApp</a>
+          </div>
+        </div>
+
+        <!-- Producto 3 -->
+        <div class="col-md-4">
+          <div class="p-3 rounded bg-secondary bg-opacity-10 shadow-sm text-center">
+            <img src="img/tvbox8k.png" class="img-fluid rounded mb-3" alt="Auriculares">
+            <h5 class="fw-semibold">Tv Box 8k</h5>
+            <p class="text-secondary small">Alta calidad – Excelente batería</p>
+            <p class="fw-bold fs-5">$8.900</p>
+            <a href="#" class="btn btn-success w-100">Consultar por WhatsApp</a>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- CTA -->
+      <div class="text-center mt-5">
+        <a href="#" class="btn btn-light btn-lg">Ver catálogo completo</a>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ======================== -->
+  <!-- REMOTOS -->
+  <!-- ======================== -->
+
+  <!-- Sección: Servicios Remotos de Software -->
+  <section id="servicios-remotos" class="py-5" style="background:#0d0d0d; color:#f2f2f2;">
+    <div class="container text-center">
+
+
+      <h2 class="fw-bold mb-4">Servicios Remotos de Software</h2>
+      <p class="text-secondary mb-5">Soluciones a distancia para configuración, optimización y reparación de software.
+      </p>
+
+
+      <div class="row justify-content-center g-4">
+
+
+        <!-- Formulario -->
+        <div class="col-md-8">
+          <div class="p-4 rounded shadow-lg bg-secondary bg-opacity-10">
+
+
+            <h4 class="fw-semibold mb-4">Consultá tu Servicio</h4>
+
+
+            <form>
+
+
+              <!-- Marca del dispositivo -->
+              <div class="mb-3 text-start">
+                <label class="form-label">Marca del celular</label>
+                <select class="form-select">
+                  <option selected>Elegir marca...</option>
+                  <option>Samsung</option>
+                  <option>Motorola</option>
+                  <option>Xiaomi / Redmi</option>
+                  <option>iPhone</option>
+                  <option>Huawei</option>
+                  <option>Otros</option>
+                </select>
+              </div>
+
+
+              <!-- Modelo exacto -->
+              <div class="mb-3 text-start">
+                <label class="form-label">Modelo exacto</label>
+                <input type="text" class="form-control" placeholder="Ej: Samsung A12, iPhone 11, Moto G7" />
+              </div>
+
+
+              <!-- Tipo de servicio -->
+              <div class="mb-3 text-start">
+                <label class="form-label">Servicio requerido</label>
+                <select class="form-select">
+                  <option selected>Seleccionar servicio...</option>
+                  <option>Optimización del sistema</option>
+                  <option>Limpieza de software</option>
+                  <option>Eliminación de virus</option>
+                  <option>Recuperación de datos</option>
+                  <option>Instalación de firmware</option>
+                  <option>Configuraciones avanzadas</option>
+                </select>
+              </div>
+
+
+              <!-- Descripción opcional -->
+              <div class="mb-3 text-start">
+                <label class="form-label">Detalles adicionales (opcional)</label>
+                <textarea class="form-control" rows="3" placeholder="Describí brevemente el problema"></textarea>
+              </div>
+
+
+              <!-- Botón enviar -->
+              <button type="submit" class="btn btn-success btn-lg mt-2 w-100">Enviar Consulta</button>
+
+
+
+          </div>
+  </section>
+
+
+
+
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
